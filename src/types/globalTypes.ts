@@ -67,14 +67,22 @@ export enum AppErrorCode {
 export enum AppExtensionTargetEnum {
   CREATE = "CREATE",
   MORE_ACTIONS = "MORE_ACTIONS",
+  CATALOG = "CATALOG",
+  ORDERS = "ORDERS",
+  CUSTOMERS = "CUSTOMERS",
+  DISCOUNTS = "DISCOUNTS",
+  PAGES = "PAGES",
+  TRANSLATIONS = "TRANSLATIONS",
 }
 
 export enum AppExtensionTypeEnum {
   DETAILS = "DETAILS",
   OVERVIEW = "OVERVIEW",
+  NAVIGATION = "NAVIGATION",
 }
 
 export enum AppExtensionViewEnum {
+  ALL = "ALL",
   PRODUCT = "PRODUCT",
 }
 

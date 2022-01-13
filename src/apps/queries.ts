@@ -85,6 +85,9 @@ export const extensionList = gql`
           type
           target
           accessToken
+          permissions {
+            code
+          }
         }
       }
     }
