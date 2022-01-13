@@ -2499,13 +2499,13 @@ exports[`Storyshots Channels / Channels with variants availability card default 
                 </div>
                 <div
                   class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                  style="font-size:sm"
+                  style="font-size:12px"
                 >
                   2 variants
                 </div>
                 <div
                   class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                  style="font-size:sm"
+                  style="font-size:12px"
                 >
                   Visible since 07/30/2020
                 </div>
@@ -2866,13 +2866,13 @@ exports[`Storyshots Channels / Channels with variants availability card default 
                 </div>
                 <div
                   class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                  style="font-size:sm"
+                  style="font-size:12px"
                 >
                   2 variants
                 </div>
                 <div
                   class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                  style="font-size:sm"
+                  style="font-size:12px"
                 >
                   Visible since 07/30/2020
                 </div>
@@ -18118,7 +18118,7 @@ exports[`Storyshots Orders / OrderHistory default 1`] = `
                     >
                       <div
                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                        style="font-size:sm"
+                        style="font-size:12px"
                       >
                         Products refunded
                       </div>
@@ -18135,7 +18135,7 @@ exports[`Storyshots Orders / OrderHistory default 1`] = `
                             >
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Cow's milk
                               </div>
@@ -18145,7 +18145,7 @@ exports[`Storyshots Orders / OrderHistory default 1`] = `
                             >
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 qty: 4
                               </div>
@@ -18162,7 +18162,7 @@ exports[`Storyshots Orders / OrderHistory default 1`] = `
                             >
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Goat's milk
                               </div>
@@ -18172,7 +18172,7 @@ exports[`Storyshots Orders / OrderHistory default 1`] = `
                             >
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 qty: 4
                               </div>
@@ -18187,7 +18187,7 @@ exports[`Storyshots Orders / OrderHistory default 1`] = `
                       </div>
                       <div
                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                        style="font-size:sm"
+                        style="font-size:12px"
                       >
                         Transaction reference
                       </div>
@@ -112405,7 +112405,7 @@ exports[`Storyshots Views / Orders / Order details cancelled 1`] = `
                             >
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Products refunded
                               </div>
@@ -112422,7 +112422,7 @@ exports[`Storyshots Views / Orders / Order details cancelled 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Cow's milk
                                       </div>
@@ -112432,7 +112432,7 @@ exports[`Storyshots Views / Orders / Order details cancelled 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -112449,7 +112449,7 @@ exports[`Storyshots Views / Orders / Order details cancelled 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Goat's milk
                                       </div>
@@ -112459,7 +112459,7 @@ exports[`Storyshots Views / Orders / Order details cancelled 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -112474,7 +112474,7 @@ exports[`Storyshots Views / Orders / Order details cancelled 1`] = `
                               </div>
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Transaction reference
                               </div>
@@ -114523,7 +114523,7 @@ exports[`Storyshots Views / Orders / Order details default 1`] = `
                             >
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Products refunded
                               </div>
@@ -114540,7 +114540,7 @@ exports[`Storyshots Views / Orders / Order details default 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Cow's milk
                                       </div>
@@ -114550,7 +114550,7 @@ exports[`Storyshots Views / Orders / Order details default 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -114567,7 +114567,7 @@ exports[`Storyshots Views / Orders / Order details default 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Goat's milk
                                       </div>
@@ -114577,7 +114577,7 @@ exports[`Storyshots Views / Orders / Order details default 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -114592,7 +114592,7 @@ exports[`Storyshots Views / Orders / Order details default 1`] = `
                               </div>
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Transaction reference
                               </div>
@@ -116673,7 +116673,7 @@ exports[`Storyshots Views / Orders / Order details fulfilled 1`] = `
                             >
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Products refunded
                               </div>
@@ -116690,7 +116690,7 @@ exports[`Storyshots Views / Orders / Order details fulfilled 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Cow's milk
                                       </div>
@@ -116700,7 +116700,7 @@ exports[`Storyshots Views / Orders / Order details fulfilled 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -116717,7 +116717,7 @@ exports[`Storyshots Views / Orders / Order details fulfilled 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Goat's milk
                                       </div>
@@ -116727,7 +116727,7 @@ exports[`Storyshots Views / Orders / Order details fulfilled 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -116742,7 +116742,7 @@ exports[`Storyshots Views / Orders / Order details fulfilled 1`] = `
                               </div>
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Transaction reference
                               </div>
@@ -119431,7 +119431,7 @@ exports[`Storyshots Views / Orders / Order details no customer note 1`] = `
                             >
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Products refunded
                               </div>
@@ -119448,7 +119448,7 @@ exports[`Storyshots Views / Orders / Order details no customer note 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Cow's milk
                                       </div>
@@ -119458,7 +119458,7 @@ exports[`Storyshots Views / Orders / Order details no customer note 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -119475,7 +119475,7 @@ exports[`Storyshots Views / Orders / Order details no customer note 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Goat's milk
                                       </div>
@@ -119485,7 +119485,7 @@ exports[`Storyshots Views / Orders / Order details no customer note 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -119500,7 +119500,7 @@ exports[`Storyshots Views / Orders / Order details no customer note 1`] = `
                               </div>
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Transaction reference
                               </div>
@@ -121579,7 +121579,7 @@ exports[`Storyshots Views / Orders / Order details no payment 1`] = `
                             >
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Products refunded
                               </div>
@@ -121596,7 +121596,7 @@ exports[`Storyshots Views / Orders / Order details no payment 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Cow's milk
                                       </div>
@@ -121606,7 +121606,7 @@ exports[`Storyshots Views / Orders / Order details no payment 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -121623,7 +121623,7 @@ exports[`Storyshots Views / Orders / Order details no payment 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Goat's milk
                                       </div>
@@ -121633,7 +121633,7 @@ exports[`Storyshots Views / Orders / Order details no payment 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -121648,7 +121648,7 @@ exports[`Storyshots Views / Orders / Order details no payment 1`] = `
                               </div>
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Transaction reference
                               </div>
@@ -123729,7 +123729,7 @@ exports[`Storyshots Views / Orders / Order details no shipping address 1`] = `
                             >
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Products refunded
                               </div>
@@ -123746,7 +123746,7 @@ exports[`Storyshots Views / Orders / Order details no shipping address 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Cow's milk
                                       </div>
@@ -123756,7 +123756,7 @@ exports[`Storyshots Views / Orders / Order details no shipping address 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -123773,7 +123773,7 @@ exports[`Storyshots Views / Orders / Order details no shipping address 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Goat's milk
                                       </div>
@@ -123783,7 +123783,7 @@ exports[`Storyshots Views / Orders / Order details no shipping address 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -123798,7 +123798,7 @@ exports[`Storyshots Views / Orders / Order details no shipping address 1`] = `
                               </div>
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Transaction reference
                               </div>
@@ -125871,7 +125871,7 @@ exports[`Storyshots Views / Orders / Order details partially fulfilled 1`] = `
                             >
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Products refunded
                               </div>
@@ -125888,7 +125888,7 @@ exports[`Storyshots Views / Orders / Order details partially fulfilled 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Cow's milk
                                       </div>
@@ -125898,7 +125898,7 @@ exports[`Storyshots Views / Orders / Order details partially fulfilled 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -125915,7 +125915,7 @@ exports[`Storyshots Views / Orders / Order details partially fulfilled 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Goat's milk
                                       </div>
@@ -125925,7 +125925,7 @@ exports[`Storyshots Views / Orders / Order details partially fulfilled 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -125940,7 +125940,7 @@ exports[`Storyshots Views / Orders / Order details partially fulfilled 1`] = `
                               </div>
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Transaction reference
                               </div>
@@ -128021,7 +128021,7 @@ exports[`Storyshots Views / Orders / Order details payment confirmed 1`] = `
                             >
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Products refunded
                               </div>
@@ -128038,7 +128038,7 @@ exports[`Storyshots Views / Orders / Order details payment confirmed 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Cow's milk
                                       </div>
@@ -128048,7 +128048,7 @@ exports[`Storyshots Views / Orders / Order details payment confirmed 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -128065,7 +128065,7 @@ exports[`Storyshots Views / Orders / Order details payment confirmed 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Goat's milk
                                       </div>
@@ -128075,7 +128075,7 @@ exports[`Storyshots Views / Orders / Order details payment confirmed 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -128090,7 +128090,7 @@ exports[`Storyshots Views / Orders / Order details payment confirmed 1`] = `
                               </div>
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Transaction reference
                               </div>
@@ -130171,7 +130171,7 @@ exports[`Storyshots Views / Orders / Order details payment error 1`] = `
                             >
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Products refunded
                               </div>
@@ -130188,7 +130188,7 @@ exports[`Storyshots Views / Orders / Order details payment error 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Cow's milk
                                       </div>
@@ -130198,7 +130198,7 @@ exports[`Storyshots Views / Orders / Order details payment error 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -130215,7 +130215,7 @@ exports[`Storyshots Views / Orders / Order details payment error 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Goat's milk
                                       </div>
@@ -130225,7 +130225,7 @@ exports[`Storyshots Views / Orders / Order details payment error 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -130240,7 +130240,7 @@ exports[`Storyshots Views / Orders / Order details payment error 1`] = `
                               </div>
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Transaction reference
                               </div>
@@ -132321,7 +132321,7 @@ exports[`Storyshots Views / Orders / Order details pending payment 1`] = `
                             >
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Products refunded
                               </div>
@@ -132338,7 +132338,7 @@ exports[`Storyshots Views / Orders / Order details pending payment 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Cow's milk
                                       </div>
@@ -132348,7 +132348,7 @@ exports[`Storyshots Views / Orders / Order details pending payment 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -132365,7 +132365,7 @@ exports[`Storyshots Views / Orders / Order details pending payment 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Goat's milk
                                       </div>
@@ -132375,7 +132375,7 @@ exports[`Storyshots Views / Orders / Order details pending payment 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -132390,7 +132390,7 @@ exports[`Storyshots Views / Orders / Order details pending payment 1`] = `
                               </div>
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Transaction reference
                               </div>
@@ -134471,7 +134471,7 @@ exports[`Storyshots Views / Orders / Order details refunded payment 1`] = `
                             >
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Products refunded
                               </div>
@@ -134488,7 +134488,7 @@ exports[`Storyshots Views / Orders / Order details refunded payment 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Cow's milk
                                       </div>
@@ -134498,7 +134498,7 @@ exports[`Storyshots Views / Orders / Order details refunded payment 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -134515,7 +134515,7 @@ exports[`Storyshots Views / Orders / Order details refunded payment 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Goat's milk
                                       </div>
@@ -134525,7 +134525,7 @@ exports[`Storyshots Views / Orders / Order details refunded payment 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -134540,7 +134540,7 @@ exports[`Storyshots Views / Orders / Order details refunded payment 1`] = `
                               </div>
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Transaction reference
                               </div>
@@ -136621,7 +136621,7 @@ exports[`Storyshots Views / Orders / Order details rejected payment 1`] = `
                             >
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Products refunded
                               </div>
@@ -136638,7 +136638,7 @@ exports[`Storyshots Views / Orders / Order details rejected payment 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Cow's milk
                                       </div>
@@ -136648,7 +136648,7 @@ exports[`Storyshots Views / Orders / Order details rejected payment 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -136665,7 +136665,7 @@ exports[`Storyshots Views / Orders / Order details rejected payment 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Goat's milk
                                       </div>
@@ -136675,7 +136675,7 @@ exports[`Storyshots Views / Orders / Order details rejected payment 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -136690,7 +136690,7 @@ exports[`Storyshots Views / Orders / Order details rejected payment 1`] = `
                               </div>
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Transaction reference
                               </div>
@@ -138771,7 +138771,7 @@ exports[`Storyshots Views / Orders / Order details unfulfilled 1`] = `
                             >
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Products refunded
                               </div>
@@ -138788,7 +138788,7 @@ exports[`Storyshots Views / Orders / Order details unfulfilled 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Cow's milk
                                       </div>
@@ -138798,7 +138798,7 @@ exports[`Storyshots Views / Orders / Order details unfulfilled 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -138815,7 +138815,7 @@ exports[`Storyshots Views / Orders / Order details unfulfilled 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         Goat's milk
                                       </div>
@@ -138825,7 +138825,7 @@ exports[`Storyshots Views / Orders / Order details unfulfilled 1`] = `
                                     >
                                       <div
                                         class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                        style="font-size:sm"
+                                        style="font-size:12px"
                                       >
                                         qty: 4
                                       </div>
@@ -138840,7 +138840,7 @@ exports[`Storyshots Views / Orders / Order details unfulfilled 1`] = `
                               </div>
                               <div
                                 class="MuiTypography-root-id MuiTypography-caption-id MuiTypography-colorTextSecondary-id"
-                                style="font-size:sm"
+                                style="font-size:12px"
                               >
                                 Transaction reference
                               </div>
